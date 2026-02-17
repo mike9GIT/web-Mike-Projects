@@ -1,4 +1,4 @@
-# meus Projetos de Web-Development
+# meus projetos de Web-Development
 
 este repositório reúne projetos que demonstram minha evolução e domínio técnico nas seguintes tecnologias:
 
